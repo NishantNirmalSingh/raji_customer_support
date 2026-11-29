@@ -510,5 +510,5 @@ with gr.Blocks(
             outputs=download_file
         )
 
-demo.queue().launch()
+demo.queue()
 
